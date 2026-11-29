@@ -349,7 +349,6 @@
 ||demosoftonline.com^
 ||demoteam.ch^
 ||dh3.com^
-||dhcp.biz^
 ||dhis.org^
 ||dhs.org^
 ||didns.ru^
@@ -1462,6 +1461,7 @@
 ||onmypc.us^
 ||onthewifi.com^
 ||ooguy.com^
+||opik.net^
 ||opior.com^
 ||oray.com^
 ||oray.com.cn^
