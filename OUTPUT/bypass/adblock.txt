@@ -137,9 +137,7 @@
 ||autoipset.com^
 ||autumnhillsapts.com^
 ||avandns.com^
-||avrupa-atakoy.com^
 ||avrupa-koru.com^
-||avrupaatakoy.com^
 ||awiki.org^
 ||ax.lt^
 ||b0b.org^
@@ -1423,6 +1421,7 @@
 ||now-dns.org^
 ||now.im^
 ||nowddns.com^
+||ns01.biz^
 ||ns01.info^
 ||ns01.us^
 ||ns02.biz^
@@ -1625,7 +1624,6 @@
 ||sannon-stamm.com^
 ||saves-the-whales.com^
 ||scay.net^
-||schrottspiele.de^
 ||scieron.com^
 ||scottlewisonline.com^
 ||scottstreit.com^
