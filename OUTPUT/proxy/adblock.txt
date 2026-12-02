@@ -1533,6 +1533,7 @@
 ||aliassystems.com^
 ||aliasvisualizationstudio.com^
 ||aliaswavefront.com^
+||alibabacloudsso.com^
 ||alicejapan.co.jp^
 ||alicesoft.com^
 ||aliengu.com^
@@ -25160,6 +25161,7 @@
 ||tail-f.com^
 ||tailf.com^
 ||tails.net^
+||tailscale.com^
 ||tailscale.io^
 ||tailwindtraders.com^
 ||taiolongdh.sbs^
