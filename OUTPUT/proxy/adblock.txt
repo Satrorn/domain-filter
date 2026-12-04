@@ -20616,6 +20616,7 @@
 ||paywb.com^
 ||paywb.ru^
 ||payypal.com^
+||payzonaecom.com^
 ||pbabes.com^
 ||pbjar1205.pro^
 ||pbs.org^
@@ -27427,6 +27428,7 @@
 ||viber.co.jp^
 ||viber.com^
 ||viber.me^
+||vibes.ai^
 ||vica.info^
 ||victimsofcommunism.org^
 ||vid.me^
@@ -29827,6 +29829,7 @@
 ||yb-payment.ru^
 ||yccdn.ru^
 ||yclients.com^
+||yclients.ru^
 ||ycombinator.com^
 ||ydb.tech^
 ||ydn.com.tw^
