@@ -928,6 +928,7 @@
 ||hyperhost.icu^
 ||i.233py.com^
 ||iamallama.com^
+||iamgr.com^
 ||iask.in^
 ||ibksturm.synology.me^
 ||ibuki.cgnat.net^
@@ -1254,7 +1255,6 @@
 ||mrface.com^
 ||mrnorris.com^
 ||mrslove.com^
-||msof.us^
 ||mtrstore.com^
 ||mudchute.com^
 ||musterihizmetleri.com^
@@ -1480,6 +1480,7 @@
 ||pedie.info^
 ||peiseler.us^
 ||pendulumaudio.com^
+||peoplepower.hk^
 ||peregrineair.com^
 ||perezsecurity.com^
 ||petrimex.com^
