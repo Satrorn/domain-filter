@@ -179,6 +179,7 @@
 ||1bigclub.com^
 ||1bokeponline.top^
 ||1classtube.com^
+||1cooldns.com^
 ||1degree.com.au^
 ||1drv.com^
 ||1drv.ms^
@@ -410,6 +411,7 @@
 ||4chan.com^
 ||4chan.org^
 ||4channel.org^
+||4cloud.click^
 ||4club.com^
 ||4dq.com^
 ||4ebaytraders.com^
@@ -751,6 +753,7 @@
 ||a0pple.net^
 ||a1av.xyz^
 ||a2z.com^
+||a2z.org.cn^
 ||a7sex.com^
 ||aa1141.com^
 ||aa1142.com^
@@ -833,7 +836,9 @@
 ||acasadasbrasileirinhas.com.br^
 ||acast.com^
 ||accbusiness.com^
+||accdn.com.cn^
 ||acces-vod.com^
+||accesscam.org^
 ||accessfacebookfromschool.com^
 ||accim.org^
 ||accomable.com^
@@ -911,6 +916,7 @@
 ||adblockcdn.com^
 ||adblockplus.org^
 ||adcex.com^
+||adcommerce.cn^
 ||adcommerce.tv^
 ||addictedtocoffee.de^
 ||addison-wesley.ch^
@@ -948,6 +954,7 @@
 ||adidas.ca^
 ||adidas.ch^
 ||adidas.cl^
+||adidas.cn^
 ||adidas.co^
 ||adidas.co.id^
 ||adidas.co.in^
@@ -1005,6 +1012,7 @@
 ||adidassailing.com^
 ||adidasspecialtysports.at^
 ||adidasspecialtysports.be^
+||adidasspecialtysports.cn^
 ||adidasspecialtysports.co.uk^
 ||adidasspecialtysports.cz^
 ||adidasspecialtysports.de^
@@ -1481,6 +1489,7 @@
 ||akatns.net^
 ||akatsukiworks.com^
 ||akbars.ru^
+||akcdn.com.cn^
 ||akcept.ru^
 ||akiba-online.com^
 ||akiba-souken.com^
@@ -1511,6 +1520,7 @@
 ||alexlur.org^
 ||alfa.me^
 ||alfabank.ru^
+||alfabank.sale^
 ||alfabank.st^
 ||alfadirect.ru^
 ||alfera.com.hk^
@@ -1812,6 +1822,7 @@
 ||amazonauthorinsights.com^
 ||amazonaws-china.com^
 ||amazonaws.biz^
+||amazonaws.cn^
 ||amazonaws.co.uk^
 ||amazonaws.com^
 ||amazonaws.com.cn^
@@ -1854,7 +1865,9 @@
 ||amazonvideo.cc^
 ||amazonvideo.com^
 ||amazonvideodirect.com^
+||amazonwebservices.cn^
 ||amazonwebservices.com^
+||amazonwebservices.com.cn^
 ||amazonworkdocs.cn^
 ||amazonworkdocs.com^
 ||amazonworkdocs.com.cn^
@@ -1914,6 +1927,7 @@
 ||amzn.asia^
 ||amzn.com^
 ||amzn.to^
+||amzndns-cn.cn^
 ||amzndns.co.uk^
 ||amzndns.com^
 ||amzndns.net^
@@ -2187,6 +2201,7 @@
 ||appdynamics.org^
 ||appe-store.com^
 ||appexchange.com^
+||appforebay.cn^
 ||appget.com^
 ||appl-e.com^
 ||appl.com^
@@ -2637,6 +2652,7 @@
 ||asebay.com^
 ||asexdoll.com^
 ||asextube.net^
+||asfiovnxocqpcry.com.cn^
 ||asg.to^
 ||asha.org^
 ||ashemaletube.com^
@@ -3111,11 +3127,15 @@
 ||awetv.com^
 ||awflapp.top^
 ||awjq.cc^
+||aws-border.cn^
+||aws-icp-domain-manager.cn^
 ||aws-iot-hackathon.com^
 ||aws.com^
 ||aws.dev^
 ||awsapprunner.com^
+||awsapps.cn^
 ||awsapps.com^
+||awsapps.com.cn^
 ||awsautopilot.com^
 ||awsautoscaling.com^
 ||awsbraket.com^
@@ -3129,6 +3149,7 @@
 ||awsloft-johannesburg.com^
 ||awsloft-stockholm.com^
 ||awssecworkshops.com^
+||awsstatic.cn^
 ||awsstatic.com^
 ||awsthinkbox.com^
 ||awstrack.me^
@@ -5147,6 +5168,7 @@
 ||bullog.org^
 ||bullogger.com^
 ||bululusexdoll.com^
+||bumbleshrimp.com^
 ||bumingbai.net^
 ||bumpshare.com^
 ||bumptop.ca^
@@ -5397,6 +5419,7 @@
 ||camcam.cc^
 ||camdolls.com^
 ||camduct.com^
+||camdvr.org^
 ||camelot-europe.com^
 ||camelotherald.com^
 ||camelotherald.net^
@@ -5569,6 +5592,7 @@
 ||cartoonsexfantazy.com^
 ||cartoontube.com^
 ||cartoonville.net^
+||casacam.net^
 ||casadeltibetbcn.org^
 ||casatibet.org.mx^
 ||cash.app^
@@ -5805,6 +5829,8 @@
 ||cfos.de^
 ||cfr.org^
 ||cfsh99.com^
+||cftest5.cn^
+||cftest6.cn^
 ||cftfc.com^
 ||cfwives.com^
 ||cg.play-analytics.com^
@@ -6311,6 +6337,7 @@
 ||cloudflarebolt.com^
 ||cloudflarebrowser.com^
 ||cloudflarechallenge.com^
+||cloudflarechina.cn^
 ||cloudflareclient.com^
 ||cloudflarecp.com^
 ||cloudflareinsights.com^
@@ -6329,6 +6356,8 @@
 ||cloudflaretest.com^
 ||cloudflarewarp.com^
 ||cloudflareworkers.com^
+||cloudfront-test.cn^
+||cloudfront.cn^
 ||cloudfront.com^
 ||cloudfront.net^
 ||cloudfunctions.net^
@@ -6570,10 +6599,13 @@
 ||conda.io^
 ||connaissancesfinancierespratiques.ca^
 ||connect-in-canada.com^
+||connectcommerce.cn^
+||connectcommerce.com.cn^
 ||connectcommerce.hk^
 ||connectcommerce.info^
 ||connectcommerce.tv^
 ||connected-drive.com^
+||connectedcommerce.cn^
 ||connectedcommerce.com^
 ||connectedcommerce.tv^
 ||connectionsacademy.com^
@@ -6910,6 +6942,8 @@
 ||cwcams.com^
 ||cws.conviva.com^
 ||cy22.tv^
+||cyber-bay.cn^
+||cyber-bay.com.cn^
 ||cyber-bay.info^
 ||cyber-bay.org^
 ||cybercrimecon.com^
@@ -7149,6 +7183,9 @@
 ||ddns.name^
 ||ddns.net^
 ||ddns.us^
+||ddnsfree.com^
+||ddnsgeek.com^
+||ddnsguru.com^
 ||ddo.jp^
 ||de-rt.com^
 ||de-rt.org^
@@ -7384,7 +7421,9 @@
 ||delldesignsystem.com^
 ||delldrivers.com^
 ||dellemc.com^
+||dellemc.com.cn^
 ||dellemcevents.com^
+||dellmobile.cn^
 ||delloutlet.com^
 ||dellpoweredge.com^
 ||dellpowersolutions.com^
@@ -7393,6 +7432,7 @@
 ||dellsupportcenter.com^
 ||delltechcenter.com^
 ||delltechnologies.com^
+||delltechnologies.com.cn^
 ||delltechnologiescapital.com^
 ||delltechnologiesworld.com^
 ||deltacredit.ru^
@@ -8397,6 +8437,8 @@
 ||dynssl.com^
 ||dynu.com^
 ||dynu.net^
+||dynuddns.com^
+||dynuddns.net^
 ||dysfz.cc^
 ||dyttapi.com^
 ||dyttapis.com^
@@ -8519,6 +8561,7 @@
 ||ebay.com^
 ||ebay.com.ar^
 ||ebay.com.au^
+||ebay.com.cn^
 ||ebay.com.ec^
 ||ebay.com.hk^
 ||ebay.com.mt^
@@ -8534,19 +8577,24 @@
 ||ebay.jp^
 ||ebay.lt^
 ||ebay.mn^
+||ebay.net.cn^
 ||ebay.nl^
 ||ebay.org^
+||ebay.org.cn^
 ||ebay.ph^
 ||ebay.pk^
 ||ebay.pl^
 ||ebay.sg^
 ||ebay.us^
 ||ebay.vn^
+||ebay.yn.cn^
+||ebay.zj.cn^
 ||ebay25.com^
 ||ebay68.com^
 ||ebaya.com^
 ||ebayads.com^
 ||ebayads.net^
+||ebayadvertising.cn^
 ||ebayadvertising.com^
 ||ebayanunsios.net^
 ||ebayauction.com^
@@ -8564,7 +8612,9 @@
 ||ebaycbt.co.kr^
 ||ebaycdn.net^
 ||ebaychina.net^
+||ebayclassifieds.cn^
 ||ebayclassifieds.com^
+||ebayclassifieds.com.cn^
 ||ebayclassifieds.info^
 ||ebayclassifieds.org^
 ||ebayclassifieds.tv^
@@ -8579,11 +8629,16 @@
 ||ebaycourse.com^
 ||ebayd.com^
 ||ebayde.com^
+||ebaydesc.cn^
+||ebaydesc.com.cn^
 ||ebaydlassifieds.com^
+||ebaydns.cn^
 ||ebaydts.com^
 ||ebayedu.com^
 ||ebayeletro.com^
+||ebayenterprise.cn^
 ||ebayenterprise.com^
+||ebayenterprise.com.cn^
 ||ebayenterprise.info^
 ||ebayenterprise.net^
 ||ebayenterprise.tv^
@@ -8619,7 +8674,9 @@
 ||ebaymall.com^
 ||ebaymarketplace.net^
 ||ebaymotors.ca^
+||ebaymotors.cn^
 ||ebaymotors.com^
+||ebaymotors.com.cn^
 ||ebaymotors.org^
 ||ebaymotorsblog.com^
 ||ebaynow.com^
@@ -8633,6 +8690,8 @@
 ||ebaypakistan.net^
 ||ebaypark.com^
 ||ebayparts.com^
+||ebaypedia.cn^
+||ebaypedia.com.cn^
 ||ebayprivacycenter.com^
 ||ebayqq.com^
 ||ebayradio.com^
@@ -8641,14 +8700,18 @@
 ||ebayshoesstore.com^
 ||ebayshop.com^
 ||ebayshop111.com^
+||ebayshopping.cn^
+||ebayshopping.com.cn^
 ||ebayshopping.org^
 ||ebaysocial.com^
 ||ebaysocial.ru^
 ||ebaysoho.com^
 ||ebaysohos.com^
+||ebaystatic.cn^
 ||ebaystatic.com^
 ||ebaystore.com^
 ||ebaystore77.com^
+||ebaystores.cn^
 ||ebaystyle.com^
 ||ebaysweden.com^
 ||ebayt.com^
@@ -10016,6 +10079,7 @@
 ||financialadvisoriq.com^
 ||financialexpress.com^
 ||financialsoccer.ca^
+||financialsoccer.com.cn^
 ||finchvpn.com^
 ||fincode.jp^
 ||find-a.jp^
@@ -11385,6 +11449,7 @@
 ||gigaxvideos.com^
 ||gigjam.com^
 ||gigporno.ru^
+||giize.com^
 ||gimy.cc^
 ||gimy.co^
 ||gimy.to^
@@ -11468,6 +11533,7 @@
 ||glarity.app^
 ||glasamerike.net^
 ||glass8.eu^
+||gleeze.com^
 ||gleline.com^
 ||glitchprod.com^
 ||glitchproductions.store^
@@ -11485,6 +11551,7 @@
 ||globalsign.be^
 ||globalsign.ch^
 ||globalsign.cloud^
+||globalsign.cn^
 ||globalsign.co.uk^
 ||globalsign.com^
 ||globalsign.com.au^
@@ -12276,6 +12343,7 @@
 ||hakaru.ai^
 ||hakkatv.org.tw^
 ||half.com^
+||half.com.cn^
 ||half.tv^
 ||halfcanada.com^
 ||halfjapan.com^
@@ -13219,6 +13287,7 @@
 ||hpsprocket.com^
 ||hpsso.com^
 ||hpstore-emea.com^
+||hpstore.cn^
 ||hpstore.com^
 ||hpstore.corpmerchandise.com^
 ||hpstorethailand.com^
@@ -15089,6 +15158,7 @@
 ||jetbrains.ai^
 ||jetbrains.cloud^
 ||jetbrains.com^
+||jetbrains.com.cn^
 ||jetbrains.dev^
 ||jetbrains.io^
 ||jetbrains.net^
@@ -15324,6 +15394,7 @@
 ||juoaa.com^
 ||jupyter.org^
 ||juroku.co.jp^
+||just-do-it.cn^
 ||just.xxx^
 ||justav.net^
 ||justdied.com^
@@ -15583,6 +15654,8 @@
 ||kijiji.ca^
 ||kijijiauto.ca^
 ||kijijiautos.ca^
+||kijijidns.cn^
+||kijijidns.com.cn^
 ||kijijiforbusiness.ca^
 ||kijijii.ca^
 ||kijijiraps.ca^
@@ -15755,6 +15828,7 @@
 ||kowalczyk.info^
 ||koyeb.app^
 ||koyeb.com^
+||kozow.com^
 ||kpacg.com^
 ||kphimsex.net^
 ||kpht85.com^
@@ -16398,6 +16472,7 @@
 ||looti.net^
 ||lordofultima.com^
 ||lorenzetti.com.br^
+||loseyourip.com^
 ||lostbetsgames.com^
 ||lotcrap.com^
 ||lotsawahouse.org^
@@ -17016,6 +17091,7 @@
 ||mcb.com.mm^
 ||mcbank.ru^
 ||mcd-holdings.co.jp^
+||mcd.cn^
 ||mcd.com^
 ||mcdelivery.co.id^
 ||mcdelivery.co.in^
@@ -17037,6 +17113,7 @@
 ||mcdonalds.co.uk^
 ||mcdonalds.com^
 ||mcdonalds.com.au^
+||mcdonalds.com.cn^
 ||mcdonalds.com.hk^
 ||mcdonalds.com.lb^
 ||mcdonalds.com.my^
@@ -17874,6 +17951,7 @@
 ||mobileicq.com^
 ||mobileid.ru^
 ||mobileinternational.com^
+||mobileinternational.com.cn^
 ||mobilemarketo.com^
 ||mobileme.dk^
 ||mobileporngames.com^
@@ -18597,6 +18675,7 @@
 ||myspacecdn.com^
 ||mysql.com^
 ||mystrikingly.com^
+||mysynology.net^
 ||mytalkbox.com^
 ||myteamspeak.com^
 ||myteenwebcam.com^
@@ -18619,6 +18698,7 @@
 ||mywaytopay.net^
 ||mywife.cc^
 ||mywifecuckold.com^
+||mywire.org^
 ||mywww.biz^
 ||myxvids.com^
 ||myxxgirl.com^
@@ -19123,10 +19203,12 @@
 ||nike-dunksb.com^
 ||nike-fr.com^
 ||nike-org.com^
+||nike-shox.cn^
 ||nike-uk.com^
 ||nike-us.com^
 ||nike-usa.com^
 ||nike.ci^
+||nike.cn^
 ||nike.com^
 ||nike.com.br^
 ||nike.com.hk^
@@ -19148,7 +19230,9 @@
 ||nikeb.com^
 ||nikebbn.com^
 ||nikebetrue.com^
+||nikebetterworld.cn^
 ||nikebetterworld.com^
+||nikebetterworld.com.cn^
 ||nikebetterworld.info^
 ||nikebetterworld.net^
 ||nikebetterworld.org^
@@ -19156,6 +19240,7 @@
 ||nikebuy.com^
 ||nikeby.com^
 ||nikecdn.com^
+||nikechina.cn^
 ||nikechosen.com^
 ||nikecloud.com^
 ||nikeclub.com^
@@ -19183,10 +19268,13 @@
 ||nikegadgets.com^
 ||nikegenealogy.com^
 ||nikegolf.ca^
+||nikegolf.cn^
 ||nikegrid.com^
 ||nikehelp.com^
 ||nikehightops.com^
 ||nikehyperdunk.com^
+||nikeid.cn^
+||nikeid.com.cn^
 ||nikeidshoes.com^
 ||nikeinc.com^
 ||nikeinc.com.cn^
@@ -19197,10 +19285,16 @@
 ||nikeitaly.com^
 ||nikekd.com^
 ||nikekid.com^
+||nikelab.cn^
+||nikelab.com.cn^
 ||nikelink.com^
+||nikeliuxiang.cn^
 ||nikeliuxiang.com^
+||nikeliuxiang.com.cn^
 ||nikelives.com^
 ||nikelunarglide.com^
+||nikemall.cn^
+||nikemall.com.cn^
 ||nikemarketing.com^
 ||niken7.com^
 ||nikenews.com^
@@ -19216,7 +19310,10 @@
 ||nikepromax.com^
 ||nikeresponsibility.com^
 ||nikereuseashoe.com^
+||nikerunclub.cn^
+||nikerunclub.com.cn^
 ||nikerunner.com^
+||nikerunning.com.cn^
 ||nikerunningshoes.com^
 ||nikesb.com^
 ||nikesbdunks.net^
@@ -19240,6 +19337,7 @@
 ||nikesoccercleats.com^
 ||nikesportswear.com^
 ||nikestares.com^
+||nikestore.cn^
 ||nikestore.com^
 ||nikestore.com.au^
 ||nikestyles.com^
@@ -19701,6 +19799,10 @@
 ||nvidiagrid.net^
 ||nvquan.org^
 ||nvtongzhisheng.org^
+||nwcdcloud.cn^
+||nwcdcloud.com.cn^
+||nwcddns.cn^
+||nwcdinfosec.cn^
 ||nwtca.org^
 ||nwxs8.com^
 ||nxta.org^
@@ -19807,6 +19909,7 @@
 ||odysee.com^
 ||oed.com^
 ||oekakiskey.com^
+||oemssl.cn^
 ||oex.com^
 ||offbeatchina.com^
 ||offerairjordanlebron.com^
@@ -20031,6 +20134,7 @@
 ||onxxxtube.com^
 ||onxxxvideo.com^
 ||ood.opsource.net^
+||ooguy.com^
 ||oojj.de^
 ||ooni.io^
 ||ooni.org^
@@ -21619,6 +21723,8 @@
 ||pqqx2.tk^
 ||practicalbusinessskills.com^
 ||practicalmoneyskills.ca^
+||practicalmoneyskills.cn^
+||practicalmoneyskills.com.cn^
 ||practicalmoneyskills.jp^
 ||practivate.adobe^
 ||practivate.adobe.ipp^
@@ -21763,7 +21869,9 @@
 ||prosiben.de^
 ||prostate-exam-info.com^
 ||prostoporno.net^
+||prostores.cn^
 ||prostores.com^
+||prostores.com.cn^
 ||prostudiobeatscybersale.com^
 ||prothots.com^
 ||proton.me^
@@ -22709,6 +22817,7 @@
 ||roughebonysex.com^
 ||roughman.net^
 ||roushuwo.com^
+||route53.cn^
 ||routerboard.com^
 ||routledgehandbooks.com^
 ||rowblocks.com^
@@ -22954,6 +23063,7 @@
 ||saffrontech.com^
 ||sagabank.co.jp^
 ||sage-observability.tech^
+||sagemaker.com.cn^
 ||sagernet.org^
 ||sahabatsetiasmartone.com^
 ||saiganak.com^
@@ -22981,6 +23091,7 @@
 ||samebags.com^
 ||samsal.com^
 ||samsung.com^
+||samsung.com.cn^
 ||samsungapps.com^
 ||samsungcloud.com^
 ||samsungconsent.com^
@@ -23949,6 +24060,7 @@
 ||sky.com^
 ||skyassets.com^
 ||skybet.com^
+||skycdn.com.cn^
 ||skyking.com.tw^
 ||skykiwi.com^
 ||skylanders.com^
@@ -25130,6 +25242,7 @@
 ||t-ofp.ru^
 ||t-pulse.ru^
 ||t-splines.com^
+||t-static-wv.ru^
 ||t-static.ru^
 ||t-stekovka.ru^
 ||t-tech.dev^
@@ -25276,6 +25389,7 @@
 ||taylorfrancis.com^
 ||tb-esim.ru^
 ||tb.pro^
+||tb.ru^
 ||tbank-online.com^
 ||tbank.ru^
 ||tbcollege.org^
@@ -25434,6 +25548,7 @@
 ||teraboxcdn.com^
 ||terapeack.com^
 ||terapeak.ca^
+||terapeak.cn^
 ||terapeak.com^
 ||terapeak.com.hk^
 ||terapeak.hk^
@@ -25718,6 +25833,7 @@
 ||thewitcher.com^
 ||thewitnesshk.com^
 ||thewonderful101.com^
+||theworkpc.com^
 ||theync.com^
 ||theyxxx.com^
 ||thieme-connect.com^
@@ -26292,6 +26408,7 @@
 ||truesocial.media^
 ||trulyergonomic.com^
 ||trunest.com^
+||trust-provider.cn^
 ||trust-provider.com^
 ||trustarc.com^
 ||trustasiassl.com^
@@ -27560,6 +27677,7 @@
 ||visa.be^
 ||visa.ca^
 ||visa.cl^
+||visa.cn^
 ||visa.co.ao^
 ||visa.co.cr^
 ||visa.co.id^
@@ -27672,6 +27790,7 @@
 ||visaglobalfinance.com^
 ||visaicsdirect.com^
 ||visainfinite.ca^
+||visainfinite.cn^
 ||visainfiniteluxuryhotels.ca^
 ||visaitalia.com^
 ||visakorea.com^
@@ -27682,7 +27801,10 @@
 ||visaluxuryhotels.com.ar^
 ||visamiddleeast.com^
 ||visanet.net^
+||visapay.cn^
 ||visapcsdirect.com^
+||visaplatinum.cn^
+||visaplatinum.com.cn^
 ||visaplus.com^
 ||visasavingsedge.ca^
 ||visasignature.co.kr^
@@ -28395,6 +28517,7 @@
 ||webpack.de^
 ||webpass.net^
 ||webpkgcache.com^
+||webredirect.org^
 ||webrtc.org^
 ||webrush.net^
 ||webs-tv.net^
@@ -29187,6 +29310,7 @@
 ||xn--74q434dwff.com^
 ||xn--74q434dwff.net^
 ||xn--7hv594h.com^
+||xn--7hvy28f.cn^
 ||xn--80aaazx1an0a.lol^
 ||xn--80aqcf7a6do.com^
 ||xn--8uq428d76d.tokyo^
@@ -29627,6 +29751,7 @@
 ||yahoo.com.bo^
 ||yahoo.com.br^
 ||yahoo.com.bz^
+||yahoo.com.cn^
 ||yahoo.com.co^
 ||yahoo.com.do^
 ||yahoo.com.ec^
@@ -29748,6 +29873,7 @@
 ||yammer.com^
 ||yamoon.club^
 ||yande.re^
+||yandex-ad.cn^
 ||yandex-bank.net^
 ||yandex-team.com^
 ||yandex-team.ru^
