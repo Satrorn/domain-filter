@@ -928,6 +928,7 @@
 ||addyoutube.com^
 ||adelaidebbs.com^
 ||adelaidenow.com.au^
+||adfox.ru^
 ||adgoogle.net^
 ||adguard-dns.com^
 ||adguard-dns.io^
@@ -1031,6 +1032,7 @@
 ||adidasusnews.com^
 ||adinst.com^
 ||admeld.com^
+||admetrica.ru^
 ||admin.recaptcha.net^
 ||admob.com^
 ||adobe-aemassets-value.com^
@@ -1084,6 +1086,7 @@
 ||adpornu.xyz^
 ||ads-pixiv.net^
 ||ads-twitter.com^
+||adsadvisor.io^
 ||adsense.com^
 ||adsensecustomsearchads.com^
 ||adsenseformobileapps.com^
@@ -2175,6 +2178,8 @@
 ||apornvideo.com^
 ||apowersoft.cn^
 ||apowersoft.com^
+||app-ads-services.com^
+||app-analytics-services-att.com^
 ||app-dynamics.com^
 ||app-measurement.net^
 ||app-pay.jp^
@@ -2529,6 +2534,7 @@
 ||appstore.hk^
 ||appstore.my^
 ||appstore.ph^
+||apptracer.ru^
 ||appule.com^
 ||appye.com^
 ||appyq.com^
@@ -5090,6 +5096,7 @@
 ||brookings.edu^
 ||brotli.org^
 ||brourou.com^
+||browser-intake-datadoghq.com^
 ||browser.kagi.com^
 ||browser.run^
 ||brucewang.net^
@@ -6941,6 +6948,7 @@
 ||cw.com.tw^
 ||cwcams.com^
 ||cws.conviva.com^
+||cxhub.ru^
 ||cy22.tv^
 ||cyber-bay.cn^
 ||cyber-bay.com.cn^
@@ -8073,7 +8081,9 @@
 ||doub.io^
 ||doubibackup.com^
 ||doubiyunbackup.com^
+||doubleclick.cn^
 ||doubleclick.com^
+||doubleclick.ne.jp^
 ||doublethinklab.org^
 ||doubmirror.cf^
 ||douchi.space^
@@ -10395,6 +10405,7 @@
 ||foursquare.com^
 ||fourthinternational.org^
 ||fourthns.systems^
+||fout.jp^
 ||fox-corporation.com^
 ||fox-news.com^
 ||fox.com^
@@ -11627,6 +11638,7 @@
 ||gmoney.org^
 ||gmopg.jp^
 ||gmosign.com^
+||gmossp-sp.jp^
 ||gmossp.jp^
 ||gmote.org^
 ||gmp4.com^
@@ -13575,6 +13587,7 @@
 ||i-book.net^
 ||i-cable.com^
 ||i-cablecomm.com^
+||i-mobile.co.jp^
 ||i-o-u.info^
 ||i-part.com.tw^
 ||i-scmp.com^
@@ -14083,6 +14096,7 @@
 ||imovie.eu^
 ||imoviegallery.com^
 ||imoviestage.com^
+||impact-ad.jp^
 ||impact.org.au^
 ||impactdesignhub.com^
 ||imperial.insendi.com^
@@ -17367,6 +17381,7 @@
 ||mickey.tv^
 ||mickybells.com^
 ||micoach.com^
+||microad.jp^
 ||microbit.org^
 ||microsoft-falcon.io^
 ||microsoft-give.com^
@@ -18481,6 +18496,7 @@
 ||my9nj.com^
 ||myaccountglobalcash.com^
 ||myactimes.com^
+||myadx.net^
 ||myamateurgirls.net^
 ||myamateurtv.com^
 ||myanmar-porn.com^
@@ -22594,6 +22610,7 @@
 ||replit.com^
 ||repo.new^
 ||report-megafon.ru^
+||report.ap.yandex-net.ru^
 ||repotama.com^
 ||repsils.no^
 ||repsneakermall.com^
@@ -23092,6 +23109,7 @@
 ||samsal.com^
 ||samsung.com^
 ||samsung.com.cn^
+||samsungadhub.com^
 ||samsungapps.com^
 ||samsungcloud.com^
 ||samsungconsent.com^
@@ -23440,6 +23458,7 @@
 ||services-exchange.com^
 ||serviceshp.com^
 ||servicetalk.io^
+||serving-sys.com^
 ||serviporno.com^
 ||sesawe.net^
 ||sesawe.org^
@@ -26067,6 +26086,7 @@
 ||timestalks.com^
 ||timeweb.cloud^
 ||timeweb.com^
+||timeweb.org^
 ||timeweb.tech^
 ||timewebcloud.kz^
 ||timi1.me^
@@ -26308,6 +26328,7 @@
 ||tps138.info^
 ||tr-west-1.myhuaweicloud.com^
 ||tr.com^
+||trace-flow.ru^
 ||tracfone.com^
 ||tracker.gg^
 ||tracker.network^
@@ -26632,6 +26653,8 @@
 ||tw.iqiyi.com^
 ||tw.weibo.com^
 ||tw01.org^
+||tw1.ru^
+||tw1.su^
 ||tw985.com^
 ||twaitter.com^
 ||twapperkeeper.com^
@@ -26643,6 +26666,7 @@
 ||twbbs.org^
 ||twbbs.tw^
 ||twblogger.com^
+||twc1.net^
 ||twca.com.tw^
 ||twcomix.com^
 ||twcstorage.ru^
@@ -27011,6 +27035,7 @@
 ||underhentai.net^
 ||underlords.com^
 ||underwoodammo.com^
+||undetectable.ai^
 ||unext-info.jp^
 ||unext.co.jp^
 ||unext.jp^
@@ -27844,6 +27869,7 @@
 ||vizvaz.com^
 ||vjav.com^
 ||vjmedia.com.hk^
+||vk-analytics.ru^
 ||vk-apps.com^
 ||vk-apps.ru^
 ||vk-cdn.me^
@@ -28527,10 +28553,13 @@
 ||website.new^
 ||websitepulse.com^
 ||websnapr.com^
+||webtm.ru^
 ||webtoons.com^
 ||webtoonscorp.com^
 ||webtype.com^
 ||webupd8.org^
+||webvisor.com^
+||webvisor.org^
 ||webwarper.net^
 ||webworkerdaily.com^
 ||wechatlawsuit.com^
@@ -29700,6 +29729,7 @@
 ||yaddal.tv^
 ||yadi.sk^
 ||yadori.club^
+||yads.tech^
 ||yaeby.info^
 ||yaeby.pro^
 ||yahoo-news.com.hk^
@@ -29875,6 +29905,7 @@
 ||yande.re^
 ||yandex-ad.cn^
 ||yandex-bank.net^
+||yandex-metrica.ru^
 ||yandex-team.com^
 ||yandex-team.ru^
 ||yandex.aero^
@@ -29924,10 +29955,12 @@
 ||yandexdataschool.ru^
 ||yandexgo.com^
 ||yandexlyceum.ru^
+||yandexmetrica.com^
 ||yandexwebcache.net^
 ||yandexwebcache.org^
 ||yanghengjun.com^
 ||yangjianli.com^
+||yango-ads.com^
 ||yango-b2b.com^
 ||yango-team.com^
 ||yango-tech.com^
@@ -30160,6 +30193,7 @@
 ||youtrack.cloud^
 ||youtrannytube.com^
 ||youtu.be^
+||youtube-3rd-party.com^
 ||youtube-nocookie.com^
 ||youtube.ae^
 ||youtube.al^
