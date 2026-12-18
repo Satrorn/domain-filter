@@ -1090,6 +1090,7 @@
 ||adsense.com^
 ||adsensecustomsearchads.com^
 ||adsenseformobileapps.com^
+||adsgram.ai^
 ||adskcloud.com^
 ||adskcloud.net^
 ||adskeng.net^
@@ -5097,6 +5098,7 @@
 ||brotli.org^
 ||brourou.com^
 ||browser-intake-datadoghq.com^
+||browser.events.data.msn.cn^
 ||browser.kagi.com^
 ||browser.run^
 ||brucewang.net^
@@ -6238,6 +6240,7 @@
 ||clannad-movie.jp^
 ||claravenger.com^
 ||clarionproject.org^
+||clarity.ms^
 ||clash.com^
 ||clashmi.app^
 ||clashmini.com^
@@ -6288,7 +6291,6 @@
 ||click-sec.com^
 ||click-url.com^
 ||clickedu.co.uk^
-||clickserver.googleads.com^
 ||clien.net^
 ||client-api.arkoselabs.com^
 ||climate-server.com^
@@ -11983,8 +11985,11 @@
 ||google.ws^
 ||googleacquisitionmigration.com^
 ||googleadapis.com^
+||googleads-cn.com^
+||googleads.com^
 ||googleadservices-cn.com^
 ||googleadservices.com^
+||googleadsserving.cn^
 ||googleanalytics.com^
 ||googleapis-cn.com^
 ||googleapis.cn^
@@ -17381,6 +17386,7 @@
 ||mickey.tv^
 ||mickybells.com^
 ||micoach.com^
+||microad.co.jp^
 ||microad.jp^
 ||microbit.org^
 ||microsoft-falcon.io^
@@ -17975,6 +17981,7 @@
 ||mobileview.page^
 ||mobilevrxxx.com^
 ||mobileways.de^
+||mobilism.org^
 ||mobimon.com.tw^
 ||mobmyanmar.com^
 ||moby.to^
@@ -18324,6 +18331,7 @@
 ||ms365surfaceoffer.com^
 ||ms4dre.com^
 ||msa-it.org^
+||msads.net^
 ||msauth.net^
 ||mschallenge2018.com^
 ||msdn.com^
@@ -18898,6 +18906,7 @@
 ||nekora.main.jp^
 ||nekoslovakia.net^
 ||nekoxxx.com^
+||nelreports.net^
 ||nenastran.com^
 ||nenitas.club^
 ||nentindo.net^
@@ -20164,6 +20173,7 @@
 ||open.com.hk^
 ||openai.com^
 ||openai.org^
+||openaifoundation.org^
 ||openaimerge.com^
 ||openallweb.com^
 ||openamt.com^
@@ -23110,6 +23120,7 @@
 ||samsung.com^
 ||samsung.com.cn^
 ||samsungadhub.com^
+||samsungads.com^
 ||samsungapps.com^
 ||samsungcloud.com^
 ||samsungconsent.com^
@@ -25278,6 +25289,7 @@
 ||t91y.com^
 ||taa-usa.org^
 ||taaze.tw^
+||tabbit.ai^
 ||tableau.com^
 ||tablesgenerator.com^
 ||taboola.com^
