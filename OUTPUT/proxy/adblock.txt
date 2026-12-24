@@ -907,6 +907,7 @@
 ||activpn.com^
 ||actualidad-rt.com^
 ||aculo.us^
+||ad.doubleclick.net^
 ||ad69.com^
 ||adam.jp^
 ||adanaatikhaber.com^
@@ -1100,6 +1101,7 @@
 ||adtcc.com^
 ||adtidy.net^
 ||adtidy.org^
+||adtrafficquality.google^
 ||adult-doujin-free-information-bureau.officialblog.jp^
 ||adult-h.com^
 ||adult-home-videos.com^
@@ -1914,6 +1916,7 @@
 ||amodoll.com^
 ||amoiist.com^
 ||amourangels.com^
+||amp.akamaized.net^
 ||amp.dev^
 ||amplifi.com^
 ||amplifyapp.com^
@@ -3023,6 +3026,7 @@
 ||avangard.ru^
 ||avast.com^
 ||avatara.com^
+||avatargarenanow-a.akamaihd.net^
 ||avbebe.com^
 ||avbody.tv^
 ||avcar.vip^
@@ -3175,6 +3179,7 @@
 ||ayshdade.info^
 ||ayshdee.xyz^
 ||ayudanintendo.com^
+||azabu-u.ac.jp^
 ||azadiradio.com^
 ||azadliq.org^
 ||azathabar.com^
@@ -5747,6 +5752,7 @@
 ||cdn77.org^
 ||cdnblackmyth.club^
 ||cdnews.com.tw^
+||cdngarenanow-a.akamaihd.net^
 ||cdninstagram.com^
 ||cdnjs.com^
 ||cdnlab.live^
@@ -6719,6 +6725,7 @@
 ||costcobusinessdelivery.com^
 ||cotolia.com^
 ||cotweet.com^
+||couchcoaster.jp^
 ||cougarsexmovies.com^
 ||counter.social^
 ||coupang.com^
@@ -7294,6 +7301,7 @@
 ||delicious.com^
 ||delicious.com.au^
 ||delivery-club.ru^
+||delivery.dmkt-sp.jp^
 ||dell.ac^
 ||dell.am^
 ||dell.at^
@@ -7903,6 +7911,7 @@
 ||dlfacebook.com^
 ||dlib.eastview.com^
 ||dlive.tv^
+||dlmobilegarena-a.akamaihd.net^
 ||dln1.ncdn.ec^
 ||dlsite.com^
 ||dlsite.com.tw^
@@ -8089,9 +8098,18 @@
 ||doub.io^
 ||doubibackup.com^
 ||doubiyunbackup.com^
+||doubleclick-net.com^
 ||doubleclick.cn^
 ||doubleclick.com^
 ||doubleclick.ne.jp^
+||doubleclick1.xyz^
+||doubleclick2.xyz^
+||doubleclick3.xyz^
+||doubleclick4.xyz^
+||doubleclick5.xyz^
+||doubleclick6.xyz^
+||doubleclickbygoogle.com^
+||doubleclicks.me^
 ||doublethinklab.org^
 ||doubmirror.cf^
 ||douchi.space^
@@ -8781,6 +8799,7 @@
 ||ecotect.com^
 ||ecotect.net^
 ||ecpa.fr^
+||ecr.aws^
 ||ecscad.com^
 ||ecspublisher.com^
 ||ecstart.com^
@@ -8835,6 +8854,7 @@
 ||egmontbooks.co.uk^
 ||egotastic.com^
 ||egta.com^
+||ehg-youtube.hitbox.com^
 ||ehgt.org^
 ||ehtracker.org^
 ||ehv.cc^
@@ -11999,6 +12019,7 @@
 ||googleadservices.com^
 ||googleadsserving.cn^
 ||googleanalytics.com^
+||googleapi.club^
 ||googleapis-cn.com^
 ||googleapis.cn^
 ||googleapis.com^
@@ -12043,6 +12064,7 @@
 ||googleplus.com^
 ||googlescholar.com^
 ||googlescholar.comusa^
+||googleseo.life^
 ||googlesile.com^
 ||googlesource.com^
 ||googlestore.com^
@@ -16634,8 +16656,10 @@
 ||lyzsxx.com^
 ||lzjscript.com^
 ||lzmtnews.org^
+||m-78.jp^
 ||m-power.com^
 ||m-sport.co.uk^
+||m.doubleclick.net^
 ||m.me^
 ||m12.vc^
 ||m2m.com^
@@ -17213,6 +17237,7 @@
 ||mediafreakcity.com^
 ||mediamatters.org^
 ||mediasama.com^
+||mediavisor.doubleclick.net^
 ||mediawiki.org^
 ||medibang.com^
 ||medical-reserve.co.jp^
@@ -17492,6 +17517,8 @@
 ||microsoftpartnercommunity.com^
 ||microsoftpartnersolutions.com^
 ||microsoftpersonalcontent.com^
+||microsoftreactor.cn^
+||microsoftreactor.com.cn^
 ||microsoftreactor.info^
 ||microsoftreactor.net^
 ||microsoftreactor.org^
@@ -19212,6 +19239,7 @@
 ||nicesshop.net^
 ||nichepornsite.com^
 ||nichepornsites.com^
+||nichibenren.or.jp^
 ||nichost.ru^
 ||nickscipio.com^
 ||nicky.xxx^
@@ -19222,6 +19250,7 @@
 ||nicolepeters.com^
 ||nicomanga.jp^
 ||niconico.com^
+||nicorette.co.kr^
 ||nicoseiga.jp^
 ||nicovideo.jp^
 ||nighost.org^
@@ -20467,6 +20496,7 @@
 ||ozxw.com^
 ||ozyoyo.com^
 ||p-cdn.us^
+||p-events-delivery.akamaized.net^
 ||pa9pal.com^
 ||paaypal.com^
 ||pachosting.com^
@@ -22455,6 +22485,7 @@
 ||react.com^
 ||reactjs.com^
 ||reactjs.org^
+||reactorms.com.cn^
 ||reactos.org^
 ||read01.com^
 ||read100.com^
@@ -22652,6 +22683,8 @@
 ||researchandcare.org^
 ||researchgate.net^
 ||researchintel.com^
+||researchkit.cn^
+||researchkit.com.cn^
 ||researchkit.hk^
 ||researchkit.net^
 ||researchkit.org^
@@ -24711,6 +24744,7 @@
 ||sshs.xyz^
 ||ssl-certificate.ch^
 ||ssl-images-amazon.com^
+||ssl-youtube.2cnt.net^
 ||ssl.com^
 ||ssl443.org^
 ||sslpaypal.org^
@@ -24873,12 +24907,14 @@
 ||static-nike.com^
 ||static-storage.net^
 ||static-verizon.com^
+||static.doubleclick.net^
 ||static.fun^
 ||static9.net.au^
 ||statically.io^
 ||staticflickr.com^
 ||staticmy.com^
 ||stationeria.com^
+||stats.g.doubleclick.net^
 ||statsmakemecry.com^
 ||statueofdemocracy.org^
 ||statuspage.io^
@@ -25207,6 +25243,8 @@
 ||swiftfinancial.com^
 ||swiftfinancial.info^
 ||swiftfinancial.net^
+||swiftui.cn^
+||swiftui.com.cn^
 ||swingercuckoldporn.com^
 ||swingerpornfun.com^
 ||swingerporntube.com^
@@ -30250,6 +30288,7 @@
 ||youtu.be^
 ||youtube-3rd-party.com^
 ||youtube-nocookie.com^
+||youtube.2cnt.net^
 ||youtube.ae^
 ||youtube.al^
 ||youtube.am^
