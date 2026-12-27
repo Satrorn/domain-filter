@@ -2041,6 +2041,7 @@
 ||annas-archive.se^
 ||annatam.com^
 ||annstores.net^
+||anntw.com^
 ||annualpelvicexam.com^
 ||anobii.com^
 ||anon-v.com^
@@ -2070,6 +2071,8 @@
 ||anthropic.team^
 ||anti1984.com^
 ||antichristendom.com^
+||antigravity-unleash.goog^
+||antigravity.google^
 ||antiphishing.nl^
 ||antiphishing.ru^
 ||antiwave.net^
@@ -2712,6 +2715,7 @@
 ||asiaone.com^
 ||asiasociety.org^
 ||asiatgp.com^
+||asiatimes.com^
 ||asiatoday.us^
 ||asjmapihost.cc^
 ||ask.com^
@@ -5199,6 +5203,7 @@
 ||bunbunhk.com^
 ||bunnycdn.com^
 ||bunnylust.com^
+||bunshun.jp^
 ||burningcamel.com^
 ||burstly.net^
 ||burstlyrewards.com^
@@ -5761,6 +5766,7 @@
 ||cdnmhws.cc^
 ||cdnmhwscc.vip^
 ||cdnpure.com^
+||cdns.com.tw^
 ||cdnst.net^
 ||cdnuc.vip^
 ||cdnvideo.ru^
@@ -5987,9 +5993,11 @@
 ||chess.com^
 ||chesscomfiles.com^
 ||chhongbi.org^
+||chiangraitimes.com^
 ||chianxv.buzz^
 ||chibabank.co.jp^
 ||chibakogyo-bank.co.jp^
+||chibanippo.co.jp^
 ||chicagolandbmw.com^
 ||chicagoncmtv.com^
 ||chicksonblackdicks.com^
@@ -6126,6 +6134,7 @@
 ||chubbypornonly.com^
 ||chubold.com^
 ||chubun.com^
+||chugoku-np.co.jp^
 ||chugokubank.co.jp^
 ||chuizi.net^
 ||chuneo.xyz^
@@ -6447,6 +6456,7 @@
 ||cnet.com^
 ||cnet.de^
 ||cnetfrance.fr^
+||cnews.com.tw^
 ||cnex.org.cn^
 ||cnineu.com^
 ||cnitter.com^
@@ -7274,6 +7284,7 @@
 ||deepfreeze.tech^
 ||deepl.com^
 ||deepmind.com^
+||deepmind.google^
 ||deepwiki.com^
 ||deepwiki.org^
 ||deezer.com^
@@ -7614,6 +7625,7 @@
 ||dialga.com^
 ||dialogflow.com^
 ||diamantewebcam.com^
+||diamond.jp^
 ||diamondgirls.co.uk^
 ||diamondgirlstudio.com^
 ||dianapost.com^
@@ -9118,7 +9130,6 @@
 ||epochweekly.com^
 ||eporner.com^
 ||eprc.com.hk^
-||eprintsw.com^
 ||epsilon.jp^
 ||eq.ccu.edu.tw^
 ||equinenow.com^
@@ -10307,6 +10318,7 @@
 ||floorp.app^
 ||floppy-tits.com^
 ||flow.dev^
+||flow.google^
 ||flow.org^
 ||flowfront.com^
 ||flowfront.net^
@@ -11285,12 +11297,14 @@
 ||gemfire.net^
 ||gemfury.com^
 ||gemini.com^
+||gemini.google^
 ||gemma.ai^
 ||gen.lib.rus.ec^
 ||genbank.ru^
 ||gencraft.com^
 ||gendai.net^
 ||generated.photos^
+||generativeai.google^
 ||genetic-technologies.am^
 ||geneticconstructor.com^
 ||geng8cn.xyz^
@@ -11587,6 +11601,7 @@
 ||globaljihad.net^
 ||globalmediaoutreach.com^
 ||globalmuseumoncommunism.org^
+||globalnewstv.com.tw^
 ||globalrescue.net^
 ||globalriskregulator.com^
 ||globalsecurity.org^
@@ -12297,6 +12312,7 @@
 ||gumtree.sg^
 ||gun-world.net^
 ||gunmabank.co.jp^
+||gunosy.com^
 ||gunsamerica.com^
 ||gunsandammo.com^
 ||guo.media^
@@ -13040,6 +13056,7 @@
 ||hogbaysoftware.com^
 ||hoge.7jp.info^
 ||hojemacau.com.mo^
+||hokkaido-np.co.jp^
 ||hokkoku.co.jp^
 ||hokuetsubank.co.jp^
 ||hokutobank.co.jp^
@@ -13627,6 +13644,7 @@
 ||i-book.net^
 ||i-cable.com^
 ||i-cablecomm.com^
+||i-meihua.com^
 ||i-mobile.co.jp^
 ||i-o-u.info^
 ||i-part.com.tw^
@@ -14949,6 +14967,7 @@
 ||izles.net^
 ||izlesem.org^
 ||izmirautodeskegitimleri.com^
+||j-cast.com^
 ||j.mp^
 ||j2objc.org^
 ||jabcomix.com^
@@ -15176,6 +15195,7 @@
 ||jbc.org^
 ||jbe-platform.com^
 ||jboss.org^
+||jbpress.ismedia.jp^
 ||jbtalks.cc^
 ||jbtalks.com^
 ||jbtalks.my^
@@ -15433,6 +15453,7 @@
 ||juiceced.xyz^
 ||juicytwink.com^
 ||jukujo-club.com^
+||jules.google^
 ||julesjordan.com^
 ||juliamiles.com^
 ||juliamovies.com^
@@ -15554,6 +15575,7 @@
 ||kamkombank.ru^
 ||kampalaexclusiveescorts.com^
 ||kanald.com.tr^
+||kanaloco.jp^
 ||kanav.info^
 ||kangye.org^
 ||kankan.today^
@@ -15832,6 +15854,7 @@
 ||knoxemm.com^
 ||koalaporn.com^
 ||kobbeatssbydredk.com^
+||kobe-np.co.jp^
 ||kobe-pastel.com^
 ||kobo.com^
 ||kobobooks.com^
@@ -15962,6 +15985,7 @@
 ||kyodonews.net^
 ||kyofun.com^
 ||kyohk.net^
+||kyoto-np.co.jp^
 ||kyotobank.co.jp^
 ||kyoyue.com^
 ||kyurem.com^
@@ -15974,6 +15998,7 @@
 ||la-mama.ru^
 ||labiennale.org^
 ||labo.wovs.tk^
+||labs.google^
 ||labyrinth2.com^
 ||lacomics.org^
 ||ladbrokes.com^
@@ -19085,7 +19110,9 @@
 ||newpppp.com^
 ||news.co.uk^
 ||news.com.au^
+||news.livedoor.com^
 ||news.net.au^
+||news.ntv.co.jp^
 ||news1.kr^
 ||news100.com.tw^
 ||news18.com^
@@ -19105,6 +19132,7 @@
 ||newscorpaustralia.com^
 ||newsdetox.ca^
 ||newsdh.com^
+||newsdig.tbs.co.jp^
 ||newsensations.com^
 ||newsextv.com^
 ||newsexwap.com^
@@ -19120,6 +19148,7 @@
 ||newsmaxtv.com^
 ||newsnowfox.com^
 ||newspeak.cc^
+||newspicks.com^
 ||newsprestigenetwork.com.au^
 ||newsprinters.co.uk^
 ||newssyndication.com^
@@ -19255,6 +19284,7 @@
 ||nicorette.co.kr^
 ||nicoseiga.jp^
 ||nicovideo.jp^
+||nifty.com^
 ||nighost.org^
 ||night.livedoor.biz^
 ||nightclub.eu^
@@ -19496,6 +19526,7 @@
 ||niosii.net^
 ||nipbank.ru^
 ||nirsoft.net^
+||nishinippon.co.jp^
 ||nishinipponbank.co.jp^
 ||nist.gov^
 ||nitter.cc^
@@ -19580,6 +19611,8 @@
 ||nos.nl^
 ||notdot.net^
 ||note.com^
+||notebook.google^
+||notebooklm.google^
 ||notegpt.io^
 ||notepad-plus-plus.org^
 ||noticias-rt.com^
@@ -20038,6 +20071,7 @@
 ||okcoin.com^
 ||okex.com^
 ||okinawabank.co.jp^
+||okinawatimes.co.jp^
 ||okiwine.jp^
 ||okk.tw^
 ||okkisokuho.com^
@@ -20219,6 +20253,7 @@
 ||op.gg^
 ||op7979.com^
 ||opac-project.eu^
+||opal.google^
 ||open-suse.ru^
 ||open.com.hk^
 ||openai.com^
@@ -21135,6 +21170,7 @@
 ||pinterest.vn^
 ||pinterestmail.com^
 ||pintool.com^
+||pinview.com.tw^
 ||pipii.tv^
 ||piposay.com^
 ||piraattilahti.org^
@@ -21831,6 +21867,7 @@
 ||presentation.new^
 ||presentationzen.com^
 ||president.ir^
+||president.jp^
 ||presidentlee.tw^
 ||press.vin^
 ||pressria.ru^
@@ -24232,6 +24269,7 @@
 ||slint.fr^
 ||slobodnaevropa.mk^
 ||slotbitches.com^
+||slownews.com^
 ||slutclit.com^
 ||slutdump.com^
 ||slutload.com^
@@ -24265,6 +24303,7 @@
 ||smartmailcloud.com^
 ||smartmediarep.com^
 ||smartnastran.com^
+||smartnews.com^
 ||smartone.com^
 ||smartoneholdings.com^
 ||smartonerobotics.com^
@@ -25410,6 +25449,7 @@
 ||taiwannews.com.tw^
 ||taiwanonline.cc^
 ||taiwansex.tw^
+||taiwantimes.com.tw^
 ||taiwantoday.tw^
 ||taiwantp.net^
 ||taiwantt.org.tw^
@@ -25468,6 +25508,7 @@
 ||target.com^
 ||targetimg1.com^
 ||tarkov.com^
+||taronews.tw^
 ||tascn.com.au^
 ||tasexy.com^
 ||tasexy.top^
@@ -25738,8 +25779,11 @@
 ||thaichix.com^
 ||thaicn.com^
 ||thaicuties.com^
+||thaiexaminer.com^
 ||thaigirls.net^
 ||thaigirls100.net^
+||thaipbsworld.com^
+||thaipublica.org^
 ||thanksloyalty.com^
 ||thawte.com^
 ||thawte.de^
@@ -26266,6 +26310,7 @@
 ||tokenplus.app^
 ||tokyo-247.com^
 ||tokyo-hot.com^
+||tokyo-np.co.jp^
 ||tokyo-porn-tube.com^
 ||tokyo-sports.co.jp^
 ||tokyo-tosho.net^
@@ -26897,6 +26942,7 @@
 ||tx.me^
 ||tx5254.com^
 ||tx5ptbp7.com^
+||txbiz.tv-tokyo.co.jp^
 ||txcloud.net^
 ||txdirectv.com^
 ||txmblr.com^
