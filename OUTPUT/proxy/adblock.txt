@@ -14355,6 +14355,7 @@
 ||instituteofwar.org^
 ||instructables.com^
 ||insuyo.xyz^
+||int-azure-api.net^
 ||intagram.com^
 ||intagrm.com^
 ||intc.com^
@@ -18855,6 +18856,7 @@
 ||namsisi.com^
 ||namu.wiki^
 ||nan-net.com^
+||nano.org^
 ||nanonamad.com^
 ||nanopool.org^
 ||nantobank.co.jp^
@@ -22682,6 +22684,7 @@
 ||registerhulu.com^
 ||registeridm.com^
 ||registry.google^
+||regprivate.ru^
 ||reimu.net^
 ||reiporno.com^
 ||relateiq.com^
@@ -27336,6 +27339,7 @@
 ||utcnist2.colorado.edu^
 ||utcnist3.colorado.edu^
 ||utdstc.com^
+||utopia.cool^
 ||utopianpal.com^
 ||uu-gg.com^
 ||uug22.com^
@@ -28108,6 +28112,7 @@
 ||vmwxw.com^
 ||vn.hao123.com^
 ||vnanchoi.ca^
+||vneshtbank.ru^
 ||vnet.link^
 ||vnware.net^
 ||voa.gov^
@@ -28966,6 +28971,7 @@
 ||wilsoncenter.org^
 ||wimpmusic.com^
 ||windows-int.net^
+||windows-ppe.net^
 ||windows.com^
 ||windows.net^
 ||windows.nl^
